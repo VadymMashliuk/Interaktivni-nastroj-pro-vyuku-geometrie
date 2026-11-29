@@ -3,7 +3,7 @@ function vypocitatCtverec()
     const delkaStrany = Number(document.getElementById("delkaStrany").value);
     const plochaCtverce = delkaStrany ** 2;
     const obvodCtverce = delkaStrany * 4;
-    const uhloprickaCtverce = delkaStrany * 1.41421;
+    const uhloprickaCtverce = delkaStrany * Math.sqrt(2);
     document.getElementById("plochaCtverce").textContent = plochaCtverce;
     document.getElementById("obvodCtverce").textContent = obvodCtverce;
     document.getElementById("uhloprickaCtverce").textContent = uhloprickaCtverce;
@@ -82,7 +82,13 @@ function vypocitatPravidelnyMnohouhelnik()
     document.getElementById("druhaUhloprickaPravidelnehoMnohouhelniku").textContent = druhaUhloprickaPravidelnehoMnohouhelniku;
 }
 
-vypocitatKrychle()
+function vypocitatKrychle()
 {
     const delkaHrany = Number(document.getElementById("delkaHrany").value);
+    const povrchKrychle = 6 * delkaHrany ** 2;
+    const objemKrychle = delkaHrany ** 3;
+    const prostorovaUhloprickaKrychle = delkaHrany * Math.sqrt(3); 
+    document.getElementById("povrchKrychle").textContent = povrchKrychle;
+    document.getElementById("objemKrychle").textContent = objemKrychle;
+    document.getElementById("prostorovaUhloprickaKrychle").textContent = prostorovaUhloprickaKrychle;
 }
