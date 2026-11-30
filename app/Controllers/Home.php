@@ -36,8 +36,13 @@ class Home extends BaseController
     {
         return view('pravidelnyMnohouhelnik');
     }
+
     public function krychle()
     {
         return view('krychle');
+    }
+    public function obdelnikovyRovnobeznosten()
+    {
+        return view('obdelnikovyRovnobeznosten');
     }
 }

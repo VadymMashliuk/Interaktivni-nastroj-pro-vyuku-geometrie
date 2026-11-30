@@ -12,3 +12,4 @@ $routes->get('rovnobeznik', 'Home::rovnobeznik');
 $routes->get('kosoctverec', 'Home::kosoctverec');
 $routes->get('pravidelnyMnohouhelnik', 'Home::pravidelnyMnohouhelnik');
 $routes->get('krychle', 'Home::krychle');
+$routes->get('obdelnikovyRovnobeznosten', 'Home::obdelnikovyRovnobeznosten');

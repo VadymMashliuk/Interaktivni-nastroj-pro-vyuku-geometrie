@@ -34,10 +34,10 @@
         <td>Druhá strana</td><td>b</td><td>Délka druhé strany</td>
     </tr>
     <tr>
-        <td>Výška na stranu a</td><td>h<sub>a</sub></td><td>Kolmá vzdálenost mezi stranami <i>a</i></td>
+        <td>Výška na stranu <i>a</i></td><td>h<sub>a</sub></td><td>Kolmá vzdálenost mezi stranami <i>a</i></td>
     </tr>
     <tr>
-        <td>Výška na stranu b</td><td>h<sub>b</sub></td><td>Kolmá vzdálenost mezi stranami <i>b</i></td>
+        <td>Výška na stranu <i>b</i></td><td>h<sub>b</sub></td><td>Kolmá vzdálenost mezi stranami <i>b</i></td>
     </tr>
     <tr>
         <td>Úhel mezi stranami</td><td>α</td><td>Vnitřní úhel mezi stranami <i>a</i> a <i>b</i></td>

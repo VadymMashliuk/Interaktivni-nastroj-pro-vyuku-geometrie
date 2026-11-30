@@ -92,3 +92,15 @@ function vypocitatKrychle()
     document.getElementById("objemKrychle").textContent = objemKrychle;
     document.getElementById("prostorovaUhloprickaKrychle").textContent = prostorovaUhloprickaKrychle;
 }
+function vypocitatObdelnikovyRovnobeznosten()
+{
+    const delkaHrany = Number(document.getElementById("delkaHrany").value);
+    const sirkaHrany = Number(document.getElementById("sirkaHrany").value);
+    const vyskaHrany = Number(document.getElementById("vyskaHrany").value);
+    const povrchObdelnikovehoRovnobeznostenu = 2 * (delkaHrany * sirkaHrany + delkaHrany * vyskaHrany + sirkaHrany * vyskaHrany);
+    const objemObdelnikovehoRovnobeznostenu = delkaHrany * sirkaHrany * vyskaHrany;
+    const prostorovaUhloprickaObdelnikovehoRovnobeznostenu = Math.sqrt(delkaHrany ** 2 + sirkaHrany ** 2 + vyskaHrany ** 2);
+    document.getElementById("povrchObdelnikovehoRovnobeznostenu").textContent = povrchObdelnikovehoRovnobeznostenu;
+    document.getElementById("objemObdelnikovehoRovnobeznostenu").textContent = objemObdelnikovehoRovnobeznostenu;
+    document.getElementById("prostorovaUhloprickaObdelnikovehoRovnobeznostenu").textContent = prostorovaUhloprickaObdelnikovehoRovnobeznostenu;
+}
