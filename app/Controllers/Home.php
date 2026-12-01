@@ -45,4 +45,8 @@ class Home extends BaseController
     {
         return view('obdelnikovyRovnobeznosten');
     }
+    public function valec()
+    {
+        return view('valec');
+    }
 }

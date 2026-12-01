@@ -104,3 +104,15 @@ function vypocitatObdelnikovyRovnobeznosten()
     document.getElementById("objemObdelnikovehoRovnobeznostenu").textContent = objemObdelnikovehoRovnobeznostenu;
     document.getElementById("prostorovaUhloprickaObdelnikovehoRovnobeznostenu").textContent = prostorovaUhloprickaObdelnikovehoRovnobeznostenu;
 }
+function vypocitatValec()
+{
+    const polomerZakladny = Number(document.getElementById("polomerZakladny").value);
+    const vyska = Number(document.getElementById("vyska").value);
+    const povrchValce = 2 * 3.14159 * polomerZakladny * (polomerZakladny + vyska);
+    const objemValce = 3.14159 * polomerZakladny ** 2 * vyska;
+    const d = 2 * polomerZakladny;
+    const uhloprickaAxialnihoRezuValce = Math.sqrt(d ** 2 + vyska ** 2);
+    document.getElementById("povrchValce").textContent = povrchValce;
+    document.getElementById("objemValce").textContent = objemValce;
+    document.getElementById("uhloprickaAxialnihoRezuValce").textContent = uhloprickaAxialnihoRezuValce;
+}
