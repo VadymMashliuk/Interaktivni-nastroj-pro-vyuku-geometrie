@@ -53,4 +53,8 @@ class Home extends BaseController
     {
         return view('kuzel');
     }
+    public function koule()
+    {
+        return view('koule');
+    }
 }
