@@ -21,7 +21,7 @@
                     <a class="nav-link" href="<?= base_url('krychle') ?>">Krychle</a>
                     <a class="nav-link" href="<?= base_url('obdelnikovyRovnobeznosten') ?>">Obdélníkový rovnoběžnostěn</a>
                     <a class="nav-link" href="<?= base_url('valec') ?>">Válec</a>
-                    <a class="nav-link" href="#">Kužel</a>
+                    <a class="nav-link" href="<?= base_url('kuzel') ?>">Kužel</a>
                     <a class="nav-link" href="#">Koule</a>
                     <a class="nav-link" href="#">Jehlan</a>
                     <a class="nav-link" href="#">Hranol</a>

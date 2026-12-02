@@ -49,4 +49,8 @@ class Home extends BaseController
     {
         return view('valec');
     }
+    public function kuzel()
+    {
+        return view('kuzel');
+    }
 }

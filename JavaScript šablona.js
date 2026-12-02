@@ -116,3 +116,13 @@ function vypocitatValec()
     document.getElementById("objemValce").textContent = objemValce;
     document.getElementById("uhloprickaAxialnihoRezuValce").textContent = uhloprickaAxialnihoRezuValce;
 }
+function vypocitatKuzel()
+{
+    const polomerZakladny = Number(document.getElementById("polomerZakladny").value);
+    const vyska = Number(document.getElementById("vyska").value);
+    const l = Math.sqrt(polomerZakladny ** 2 + vyska ** 2);
+    const povrchKuzele = 3.14159 * polomerZakladny * (polomerZakladny + l);
+    const objemKuzele = (3.14159 * polomerZakladny ** 2 * vyska) / 2;
+    document.getElementById("povrchKuzele").textContent = povrchKuzele;
+    document.getElementById("objemKuzele").textContent = objemKuzele;
+}
