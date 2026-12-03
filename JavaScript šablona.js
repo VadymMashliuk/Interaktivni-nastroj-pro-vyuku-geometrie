@@ -136,3 +136,15 @@ function vypocitatKoule()
     document.getElementById("objemKoule").textContent = objemKoule;
     document.getElementById("prumerKoule").textContent = prumerKoule;
 }
+function vypocitatJehlan()
+{
+    const delkaZakladniStrany = Number(document.getElementById("delkaZakladniStrany").value);
+    const vyska = Number(document.getElementById("vyska").value);
+    const S0 = (delkaZakladniStrany ** 2 * Math.sqrt(3)) / 4;
+    const l = Math.sqrt(vyska ** 2 + ((delkaZakladniStrany * Math.sqrt(3)) / 6) ** 2);
+    const Sb = (3 * delkaZakladniStrany * l) / 2;
+    const povrchJehlanu = S0 + Sb;
+    const objemJehlanu = (S0 * vyska) / 3;
+    document.getElementById("povrchJehlanu").textContent = povrchJehlanu;
+    document.getElementById("objemJehlanu").textContent = objemJehlanu;
+}

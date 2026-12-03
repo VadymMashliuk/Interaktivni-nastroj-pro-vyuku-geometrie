@@ -8,6 +8,7 @@ class Home extends BaseController
     {
         return view('domovskaStranka');
     }
+
     public function ctverec()
     {
         return view('ctverec');
@@ -56,5 +57,9 @@ class Home extends BaseController
     public function koule()
     {
         return view('koule');
+    }
+    public function jehlan()
+    {
+        return view('jehlan');
     }
 }
