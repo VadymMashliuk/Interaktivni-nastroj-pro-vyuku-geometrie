@@ -8,7 +8,7 @@ Poloměr:
 <br><img src="<?= base_url('Kruh.png') ?>" alt="">
 <br>Plocha kruhu: <div id="plochaKruhu"></div>(S = πr<sup>2</sup>)
 <br><br>Délka kruhu: <div id="delkaKruhu"></div>(C = 2πr = πd)
-<br><br>Průměr: <div id="prumerKruhu"></div>(d = 2r)
+<br><br>Průměr kruhu: <div id="prumerKruhu"></div>(d = 2r)
 <h2 class="text-center">Vstupní parametry</h2>
 <table class="table table-hover">
     <tr>

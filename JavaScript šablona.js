@@ -126,3 +126,13 @@ function vypocitatKuzel()
     document.getElementById("povrchKuzele").textContent = povrchKuzele;
     document.getElementById("objemKuzele").textContent = objemKuzele;
 }
+function vypocitatKoule()
+{
+    const polomer = Number(document.getElementById("polomer").value);
+    const povrchKoule = 4 * 3.14159 * polomer ** 2;
+    const objemKoule = (4 * 3.14159 * polomer ** 3) / 3;
+    const prumerKoule = 2 * polomer;
+    document.getElementById("povrchKoule").textContent = povrchKoule;
+    document.getElementById("objemKoule").textContent = objemKoule;
+    document.getElementById("prumerKoule").textContent = prumerKoule;
+}
