@@ -148,3 +148,7 @@ function vypocitatJehlan()
     document.getElementById("povrchJehlanu").textContent = povrchJehlanu;
     document.getElementById("objemJehlanu").textContent = objemJehlanu;
 }
+function vypocitatHranol()
+{
+    
+}

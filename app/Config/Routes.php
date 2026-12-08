@@ -17,3 +17,4 @@ $routes->get('valec', 'Home::valec');
 $routes->get('kuzel', 'Home::kuzel');
 $routes->get('koule', 'Home::koule');
 $routes->get('jehlan', 'Home::jehlan');
+$routes->get('hranol', 'Home::hranol');

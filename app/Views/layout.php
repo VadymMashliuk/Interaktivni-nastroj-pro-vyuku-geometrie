@@ -24,7 +24,7 @@
                     <a class="nav-link" href="<?= base_url('kuzel') ?>">Kužel</a>
                     <a class="nav-link" href="<?= base_url('koule') ?>">Koule</a>
                     <a class="nav-link" href="<?= base_url('jehlan') ?>">Jehlan</a>
-                    <a class="nav-link" href="#">Hranol</a>
+                    <a class="nav-link" href="<?= base_url('hranol') ?>">Hranol</a>
                 </ul>
             </div>
         </div>

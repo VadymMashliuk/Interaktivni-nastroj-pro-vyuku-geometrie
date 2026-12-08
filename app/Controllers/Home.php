@@ -62,4 +62,8 @@ class Home extends BaseController
     {
         return view('jehlan');
     }
+    public function hranol()
+    {
+        return view('hranol');
+    }
 }
