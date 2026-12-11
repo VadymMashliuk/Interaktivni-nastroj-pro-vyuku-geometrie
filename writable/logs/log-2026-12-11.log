@@ -1,0 +1,12 @@
+CRITICAL - 2026-12-11 19:20:55 --> ErrorException: Undefined variable $totalTime
+[Method: GET, Route: /]
+in SYSTEMPATH/Debug/Toolbar/Views/toolbar.tpl.php on line 50.
+ 1 SYSTEMPATH/Debug/Toolbar/Views/toolbar.tpl.php(50): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $totalTime', '/Applications/MAMP/htdocs/Interaktivni-nastroj-pro-vyuku-geometrie/system/Debug/Toolbar/Views/toolbar.tpl.php', 50)
+ 2 SYSTEMPATH/Debug/Toolbar.php(545): include('/Applications/MAMP/htdocs/Interaktivni-nastroj-pro-vyuku-geometrie/system/Debug/Toolbar/Views/toolbar.tpl.php')
+ 3 SYSTEMPATH/Debug/Toolbar.php(508): CodeIgniter\Debug\Toolbar->format([...], 'html')
+ 4 APPPATH/Config/Events.php(49): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH/Events/Events.php(152): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH/CodeIgniter.php(348): CodeIgniter\Events\Events::trigger('pre_system')
+ 7 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

@@ -150,5 +150,12 @@ function vypocitatJehlan()
 }
 function vypocitatHranol()
 {
-    
+    const delkaZakladniStrany = Number(document.getElementById("delkaZakladniStrany").value);
+    const vyska = Number(document.getElementById("vyska").value);
+    const S0 = (delkaZakladniStrany ** 2 * Math.sqrt(3)) / 4;
+    const Sb = 3 * delkaZakladniStrany * vyska;
+    const povrchHranolu = 2 * S0 + Sb;
+    const objemHranolu = S0 * vyska;
+    document.getElementById("povrchHranolu").textContent = povrchHranolu;
+    document.getElementById("objemHranolu").textContent = objemHranolu;
 }
